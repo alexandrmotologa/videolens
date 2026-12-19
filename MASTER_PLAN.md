@@ -215,7 +215,7 @@ videolens/
 
 ### Task 1: Repository Setup and Portfolio Synchronization
 - 1.1 Initialize Git repository, configure origin remote, set description and 12 topics.
-- 1.2 Synchronize Phase 1 portfolio entries in `mtlg-site` and `mtlglabs-space`.
+- 1.2 Register project in portfolio catalog.
 - 1.3 Create project documentation, license (MIT), and humanized README.md.
 
 ### Task 2: Binary ISO MP4 Parser and Fast-Start Remuxer
